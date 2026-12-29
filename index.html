@@ -3,43 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ADITYA FURNITURE | Furniture Store</title>
-
+<title>Aditya Furniture | Crafted for Your Home</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,sans-serif;background:#FBF4E9;color:#142333}
-header{background:#142333;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+header{background:#142333;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
 .logo{font-size:23px;font-weight:bold;letter-spacing:2px}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{padding:65px 7%;background:#142333;color:white}
-.hero h1{font-size:42px;max-width:550px;line-height:1.2}
-.hero p{margin:18px 0;color:#ddd;line-height:1.6}
-.btn{display:inline-block;background:#BD5B32;color:white;padding:13px 22px;text-decoration:none;border-radius:5px;margin-top:10px}
-section{padding:45px 6%}
-h2{font-size:27px;margin-bottom:25px}
-.categories,.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.category,.product{background:white;padding:22px;border-radius:9px;box-shadow:0 3px 15px #0000000d}
-.category{text-align:center;font-weight:bold}
-.product img{width:100%;height:190px;object-fit:cover;border-radius:6px;background:#eee}
-.product h3{margin:12px 0 7px}
-.price{color:#BD5B32;font-weight:bold;font-size:19px}
-.product p{margin:8px 0;color:#666;font-size:14px}
-.contact{background:#142333;color:white;text-align:center}
-footer{background:#101c29;color:#ccc;text-align:center;padding:20px;font-size:13px}
-@media(max-width:650px){
-.hero h1{font-size:32px}
-.categories,.products{grid-template-columns:repeat(2,1fr)}
-nav{width:100%}
-nav a{margin-right:12px;margin-left:0}
-.product img{height:140px}
+.logo span{color:#D9A24C}
+nav a{color:white;text-decoration:none;margin-left:22px;font-size:14px}
+.hero{padding:85px 8%;background:linear-gradient(90deg,#142333 45%,#263d4d);color:white}
+.hero h1{font-size:clamp(38px,6vw,65px);max-width:650px;line-height:1.1;margin-bottom:20px}
+.hero h1 span{color:#D9A24C}
+.hero p{color:#e0dfd9;max-width:480px;line-height:1.8;margin-bottom:28px}
+.btn{display:inline-block;background:#BD5B32;color:white;padding:15px 25px;text-decoration:none;border-radius:4px;font-weight:bold}
+section{padding:65px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px;margin-bottom:10px}
+.heading p{color:#777}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+.category{background:#fff;padding:35px 20px;text-align:center;border:1px solid #eee;border-radius:5px}
+.category .icon{font-size:38px;margin-bottom:15px}
+.category h3{font-size:17px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.product{background:white;border-radius:6px;overflow:hidden;border:1px solid #eee}
+.product img{width:100%;height:210px;object-fit:cover}
+.product-info{padding:20px}
+.product-info h3{margin-bottom:9px}
+.product-info p{color:#777;font-size:14px;line-height:1.5;margin-bottom:15px}
+.product-info a{color:#BD5B32;text-decoration:none;font-weight:bold}
+.custom{background:#142333;color:white;text-align:center}
+.custom h2{font-size:32px;margin-bottom:15px}
+.custom p{color:#ddd;line-height:1.8;margin:0 auto 25px;max-width:550px}
+footer{background:#101d29;color:white;padding:35px 8%;text-align:center;line-height:2}
+footer span{color:#D9A24C}
+@media(max-width:600px){
+header{gap:15px}
+nav{width:100%;display:flex;gap:15px;flex-wrap:wrap}
+nav a{margin:0}
+.hero{padding:65px 7%}
+section{padding:50px 7%}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-<div class="logo">ADITYA FURNITURE</div>
+<div class="logo">ADITYA <span>FURNITURE</span></div>
 <nav>
 <a href="#home">Home</a>
 <a href="#categories">Categories</a>
@@ -49,41 +58,16 @@ nav a{margin-right:12px;margin-left:0}
 </header>
 
 <div class="hero" id="home">
-<h1>Furniture Made For Your Space.</h1>
-<p>Quality steel and wooden furniture, designed according to your needs.</p>
-<a class="btn" href="#products">Explore Furniture</a>
+<h1>Furniture That Makes Your <span>House a Home.</span></h1>
+<p>Discover thoughtfully crafted steel and wooden furniture. Your ideas, our craftsmanship. Custom designs made just the way you want.</p>
+<a class="btn" href="https://wa.me/919826422163">Explore on WhatsApp</a>
 </div>
 
 <section id="categories">
+<div class="heading">
 <h2>Explore Categories</h2>
+<p>Find the right furniture for your space.</p>
+</div>
 <div class="categories">
-<div class="category">Study Tables</div>
-<div class="category">Office Tables</div>
-<div class="category">Chairs</div>
-<div class="category">Beds</div>
-<div class="category">Wardrobes</div>
-<div class="category">Custom Furniture</div>
-</div>
-</section>
-
-<section id="products">
-<h2>Our Furniture</h2>
-<div class="products" id="product-list">
-<p>Products will appear here soon.</p>
-</div>
-</section>
-
-<section class="contact" id="contact">
-<h2>Let's Build Something For You</h2>
-<p>Custom furniture made as per your design.</p>
-<a class="btn" href="https://wa.me/919826422163">Contact on WhatsApp</a>
-<p style="margin-top:20px">Kushwaha Nagar Main Road</p>
-<p>9826422163 | 9340485686</p>
-</section>
-
-<footer>
-© 2026 ADITYA FURNITURE. All Rights Reserved.
-</footer>
-
-</body>
-</html>
+<div class="category"><div class="icon">🪑</div><h3>Study Tables</h3></div>
+<div class="
