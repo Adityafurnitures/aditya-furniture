@@ -3,71 +3,277 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aditya Furniture | Crafted for Your Home</title>
+<title>ADITYA FURNITURE | Furniture Made for You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
 <style>
+:root{
+--navy:#142333;
+--cream:#FBF4E9;
+--orange:#BD5B32;
+--gold:#D9A24C;
+--white:#fff;
+}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#FBF4E9;color:#142333}
-header{background:#142333;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:23px;font-weight:bold;letter-spacing:2px}
-.logo span{color:#D9A24C}
-nav a{color:white;text-decoration:none;margin-left:22px;font-size:14px}
-.hero{padding:85px 8%;background:linear-gradient(90deg,#142333 45%,#263d4d);color:white}
-.hero h1{font-size:clamp(38px,6vw,65px);max-width:650px;line-height:1.1;margin-bottom:20px}
-.hero h1 span{color:#D9A24C}
-.hero p{color:#e0dfd9;max-width:480px;line-height:1.8;margin-bottom:28px}
-.btn{display:inline-block;background:#BD5B32;color:white;padding:15px 25px;text-decoration:none;border-radius:4px;font-weight:bold}
-section{padding:65px 8%}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:32px;margin-bottom:10px}
-.heading p{color:#777}
-.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
-.category{background:#fff;padding:35px 20px;text-align:center;border:1px solid #eee;border-radius:5px}
-.category .icon{font-size:38px;margin-bottom:15px}
-.category h3{font-size:17px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.product{background:white;border-radius:6px;overflow:hidden;border:1px solid #eee}
-.product img{width:100%;height:210px;object-fit:cover}
-.product-info{padding:20px}
-.product-info h3{margin-bottom:9px}
-.product-info p{color:#777;font-size:14px;line-height:1.5;margin-bottom:15px}
-.product-info a{color:#BD5B32;text-decoration:none;font-weight:bold}
-.custom{background:#142333;color:white;text-align:center}
-.custom h2{font-size:32px;margin-bottom:15px}
-.custom p{color:#ddd;line-height:1.8;margin:0 auto 25px;max-width:550px}
-footer{background:#101d29;color:white;padding:35px 8%;text-align:center;line-height:2}
-footer span{color:#D9A24C}
-@media(max-width:600px){
-header{gap:15px}
-nav{width:100%;display:flex;gap:15px;flex-wrap:wrap}
-nav a{margin:0}
-.hero{padding:65px 7%}
-section{padding:50px 7%}
+html{scroll-behavior:smooth}
+body{
+font-family:'DM Sans',sans-serif;
+background:var(--cream);
+color:var(--navy);
+}
+a{text-decoration:none;color:inherit}
+header{
+height:78px;padding:0 7%;
+display:flex;align-items:center;justify-content:space-between;
+background:var(--navy);color:white;
+position:sticky;top:0;z-index:10;
+}
+.logo{font-size:21px;font-weight:800;letter-spacing:2px}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:28px;font-size:13px}
+nav a:hover{color:var(--gold)}
+.menu-btn{
+background:var(--gold);color:var(--navy);
+padding:12px 19px;border-radius:3px;font-weight:700;font-size:12px;
+}
+.hero{
+min-height:570px;
+display:flex;align-items:center;
+padding:75px 8%;
+color:white;
+background:linear-gradient(90deg,rgba(12,28,42,.94),rgba(12,28,42,.35)),
+url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1800') center/cover;
+}
+.hero-content{max-width:610px}
+.tag{
+color:var(--gold);font-size:12px;letter-spacing:4px;
+font-weight:700;margin-bottom:22px;
+}
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(43px,7vw,76px);
+line-height:1.08;margin-bottom:22px;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:15px;line-height:1.9;color:#e5e5e5;max-width:470px}
+.hero-btn{
+display:inline-block;margin-top:30px;
+background:var(--orange);color:white;
+padding:16px 27px;font-weight:700;font-size:13px;
+transition:.3s;
+}
+.hero-btn:hover{background:var(--gold);color:var(--navy);transform:translateY(-3px)}
+.section{padding:85px 8%}
+.section-top{
+display:flex;justify-content:space-between;
+align-items:end;margin-bottom:35px;gap:15px;
+}
+.eyebrow{color:var(--orange);font-size:11px;letter-spacing:3px;font-weight:800}
+.section h2{
+font-family:'Playfair Display',serif;
+font-size:clamp(30px,5vw,43px);margin-top:10px;
+}
+.subtext{color:#777;font-size:13px;line-height:1.7;margin-top:10px}
+.categories{
+display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+}
+.category{
+height:260px;position:relative;overflow:hidden;
+border-radius:5px;background:#ddd;
+}
+.category img{
+width:100%;height:100%;object-fit:cover;
+transition:transform .6s;
+}
+.category:hover img{transform:scale(1.1)}
+.category:after{
+content:'';position:absolute;inset:0;
+background:linear-gradient(transparent,rgba(0,0,0,.75));
+}
+.category h3{
+position:absolute;bottom:22px;left:20px;
+color:white;font-size:19px;z-index:1;
+}
+.products{
+display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.product{
+background:white;overflow:hidden;border-radius:5px;
+transition:.3s;
+}
+.product:hover{transform:translateY(-7px);box-shadow:0 15px 35px #14233318}
+.product img{width:100%;height:245px;object-fit:cover;display:block}
+.product-info{padding:22px}
+.product-info h3{font-size:18px;margin-bottom:9px}
+.product-info p{font-size:13px;color:#777;line-height:1.7;margin-bottom:17px}
+.product-info a{color:var(--orange);font-size:13px;font-weight:800}
+.custom{
+background:var(--navy);color:white;
+padding:80px 8%;text-align:center;
+}
+.custom h2{
+font-family:'Playfair Display',serif;
+font-size:clamp(30px,5vw,46px);margin:15px 0;
+}
+.custom p{max-width:570px;margin:auto;color:#d5d9dc;line-height:1.9;font-size:14px}
+.custom .hero-btn{margin-top:28px}
+.contact{
+padding:65px 8%;display:grid;
+grid-template-columns:1fr 1fr;gap:30px;
+}
+.contact h2{font-family:'Playfair Display',serif;font-size:32px;margin-bottom:15px}
+.contact p{color:#666;line-height:2;font-size:14px}
+.contact-box{
+background:white;padding:28px;border-radius:5px;
+}
+.contact-box a{color:var(--orange);font-weight:700}
+footer{
+background:#0c1925;color:#ddd;padding:28px 8%;
+text-align:center;font-size:12px;line-height:2;
+}
+footer span{color:var(--gold)}
+@media(max-width:800px){
+.categories{grid-template-columns:repeat(2,1fr)}
+.products{grid-template-columns:repeat(2,1fr)}
+.hero{min-height:520px}
+}
+@media(max-width:560px){
+header{height:auto;min-height:72px;padding:17px 5%;flex-wrap:wrap;gap:14px}
+.logo{font-size:18px}
+nav{order:3;width:100%;justify-content:space-between;gap:8px;font-size:11px}
+.menu-btn{padding:10px 12px}
+.hero{padding:65px 7%;min-height:490px}
+.section{padding:60px 6%}
+.categories{gap:12px}
+.category{height:190px}
+.category h3{font-size:15px;left:13px;bottom:15px}
+.products{grid-template-columns:1fr;gap:18px}
+.product img{height:230px}
+.contact{grid-template-columns:1fr;padding:55px 6%}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">ADITYA <span>FURNITURE</span></div>
+<div class="logo">ADITYA <span>FURNITURE.</span></div>
 <nav>
-<a href="#home">Home</a>
-<a href="#categories">Categories</a>
-<a href="#products">Products</a>
-<a href="#contact">Contact</a>
+<a href="#home">HOME</a>
+<a href="#categories">CATEGORIES</a>
+<a href="#products">COLLECTION</a>
+<a href="#contact">CONTACT</a>
 </nav>
+<a class="menu-btn" href="https://wa.me/919826422163">LET'S TALK ↗</a>
 </header>
 
-<div class="hero" id="home">
-<h1>Furniture That Makes Your <span>House a Home.</span></h1>
-<p>Discover thoughtfully crafted steel and wooden furniture. Your ideas, our craftsmanship. Custom designs made just the way you want.</p>
-<a class="btn" href="https://wa.me/919826422163">Explore on WhatsApp</a>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="tag">DESIGNED FOR YOUR LIFESTYLE</div>
+<h1>Make Your Space <span>Beautiful.</span></h1>
+<p>Discover furniture that combines thoughtful design, everyday comfort and quality craftsmanship. Your ideas, our creations.</p>
+<a class="hero-btn" href="#products">EXPLORE COLLECTION ↗</a>
+</div>
+</section>
+
+<section class="section" id="categories">
+<div class="section-top">
+<div>
+<div class="eyebrow">FIND YOUR STYLE</div>
+<h2>Explore Categories.</h2>
+<p class="subtext">Furniture for every corner of your home.</p>
+</div>
 </div>
 
-<section id="categories">
-<div class="heading">
-<h2>Explore Categories</h2>
-<p>Find the right furniture for your space.</p>
-</div>
 <div class="categories">
-<div class="category"><div class="icon">🪑</div><h3>Study Tables</h3></div>
-<div class="
+<a class="category" href="#products">
+<img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=700" alt="Study tables">
+<h3>Study Tables ↗</h3>
+</a>
+<a class="category" href="#products">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700" alt="Beds">
+<h3>Beds ↗</h3>
+</a>
+<a class="category" href="#products">
+<img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=700" alt="Wardrobes">
+<h3>Wardrobes ↗</h3>
+</a>
+<a class="category" href="#products">
+<img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=700" alt="Chairs">
+<h3>Chairs ↗</h3>
+</a>
+</div>
+</section>
+
+<section class="section" id="products">
+<div class="section-top">
+<div>
+<div class="eyebrow">OUR COLLECTION</div>
+<h2>Made to Inspire.</h2>
+<p class="subtext">Explore furniture ideas and find your perfect fit.</p>
+</div>
+</div>
+
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800" alt="Study table">
+<div class="product-info">
+<h3>Study Tables</h3>
+<p>Smart and functional designs for your workspace.</p>
+<a href="https://wa.me/919826422163?text=I%20want%20to%20enquire%20about%20study%20tables">ENQUIRE NOW ↗</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800" alt="Bedroom furniture">
+<div class="product-info">
+<h3>Bedroom Furniture</h3>
+<p>Make your personal space comfortable and beautiful.</p>
+<a href="https://wa.me/919826422163?text=I%20want%20to%20enquire%20about%20bedroom%20furniture">ENQUIRE NOW ↗</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=800" alt="Chairs">
+<div class="product-info">
+<h3>Chairs & Seating</h3>
+<p>Everyday comfort with a clean, modern look.</p>
+<a href="https://wa.me/919826422163?text=I%20want%20to%20enquire%20about%20chairs">ENQUIRE NOW ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="custom">
+<div class="eyebrow">MADE JUST FOR YOU</div>
+<h2>Your Idea. Your Design.</h2>
+<p>Have something special in mind? We create steel and plywood furniture according to your design and requirements. Tell us what you imagine.</p>
+<a class="hero-btn" href="https://wa.me/919826422163?text=I%20want%20custom%20furniture">CREATE YOUR FURNITURE ↗</a>
+</section>
+
+<section class="contact" id="contact">
+<div>
+<div class="eyebrow">LET'S CONNECT</div>
+<h2>Let's Make Something Beautiful.</h2>
+<p>Have a question or a custom furniture idea? Get in touch with us.</p>
+</div>
+<div class="contact-box">
+<h3>ADITYA FURNITURE</h3>
+<p>📍 Kushwaha Nagar Main Road</p>
+<p>📞 9826422163</p>
+<p>📞 9340485686</p>
+<p>Steel & Wooden Furniture</p>
+<br>
+<a href="https://wa.me/919826422163">CHAT ON WHATSAPP ↗</a>
+</div>
+</section>
+
+<footer>
+<h3>ADITYA <span>FURNITURE.</span></h3>
+<p>Crafted for your space. Made for your lifestyle.</p>
+<p>© 2026 Aditya Furniture. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
